@@ -1,0 +1,83 @@
+[
+  {
+    "aastad": "1917-1919",
+    "kuup_valimised": "1917-08-20",
+    "kuup_esimene_koosolek": null,
+    "kuup_viimane_koosolek": "1919-05-09",
+    "valimisnimekiri_allikas": "ERA.2966.2.197",
+    "valimistulemuste_nimekiri_allikas": "Eestimaa Kubermangu Teataja, nr. 35, 31 august 1917",
+    "volinike_kandidaatide_nimekiri_allikas": "Eestimaa Kubermangu Teataja, nr. 35, 31 august 1917"
+  },
+  {
+    "aastad": "1919-1921",
+    "kuup_valimised": "1919-05-18",
+    "kuup_esimene_koosolek": "1919-06-06",
+    "kuup_viimane_koosolek": "1921-02-08",
+    "valimisnimekiri_allikas": "ERA.2966.2.195,ERA.2966.2.196,ERA.2966.2.197",
+    "valimistulemuste_nimekiri_allikas": "Riigi Teataja, nr. 51, 2 august 1919",
+    "volinike_kandidaatide_nimekiri_allikas": "Riigi Teataja, nr. 51, 2 august 1919"
+  },
+  {
+    "aastad": "1921-1923",
+    "kuup_valimised": "1921-02-12,1921-02-13",
+    "kuup_esimene_koosolek": "1921-03-01",
+    "kuup_viimane_koosolek": "1923-12-28,1923-12-29",
+    "valimisnimekiri_allikas": "ERA.2966.2.198",
+    "valimistulemuste_nimekiri_allikas": "Riigi Teataja, nr. 20, 23 märts 1921",
+    "volinike_kandidaatide_nimekiri_allikas": null
+  },
+  {
+    "aastad": "1924-1926",
+    "kuup_valimised": "1923-12-01,1923-12-02",
+    "kuup_esimene_koosolek": "1924-01-15",
+    "kuup_viimane_koosolek": "1926-12-29,1926-12-30",
+    "valimisnimekiri_allikas": "ERA.2966.2.199",
+    "valimistulemuste_nimekiri_allikas": "Riigi Teataja, nr. 8-9, 18 jaanuar 1924",
+    "volinike_kandidaatide_nimekiri_allikas": "Riigi Teataja, nr. 8-9, 18 jaanuar 1924"
+  },
+  {
+    "aastad": "1927-1929",
+    "kuup_valimised": "1926-12-18,1926-12-19",
+    "kuup_esimene_koosolek": "1927-02-07",
+    "kuup_viimane_koosolek": "1929-12-30",
+    "valimisnimekiri_allikas": "ERA.2966.2.200,ERA.2966.2.201",
+    "valimistulemuste_nimekiri_allikas": "Riigi Teataja, nr. 6, 24 jaanuar 1927",
+    "volinike_kandidaatide_nimekiri_allikas": null
+  },
+  {
+    "aastad": "1930-1934",
+    "kuup_valimised": "1929-12-14,1929-12-15",
+    "kuup_esimene_koosolek": "1930-01-24",
+    "kuup_viimane_koosolek": "1934-02-14",
+    "valimisnimekiri_allikas": "ERA.2966.2.202",
+    "valimistulemuste_nimekiri_allikas": "Riigi Teataja Lisa; 4 1930-01-14",
+    "volinike_kandidaatide_nimekiri_allikas": null
+  },
+  {
+    "aastad": "1934-1939",
+    "kuup_valimised": "1934-01-14,1934-01-15",
+    "kuup_esimene_koosolek": "1934-03-02",
+    "kuup_viimane_koosolek": "1939-11-27",
+    "valimisnimekiri_allikas": "ERA.2966.2.203",
+    "valimistulemuste_nimekiri_allikas": "Riigi Teataja Lisa; 20 1934-03-13",
+    "volinike_kandidaatide_nimekiri_allikas": "Riigi Teataja Lisa; 20 1934-03-13"
+  },
+  {
+    "aastad": 1940,
+    "kuup_valimised": "1939-10-15,1939-10-16",
+    "kuup_esimene_koosolek": "1940-01-19",
+    "kuup_viimane_koosolek": "1940-07-01",
+    "valimisnimekiri_allikas": "ERA.2966.2.204",
+    "valimistulemuste_nimekiri_allikas": "Postimees 17.10.1939",
+    "volinike_kandidaatide_nimekiri_allikas": "Postimees 17.10.1939"
+  },
+  {
+    "aastad": "1940-1941",
+    "kuup_valimised": "linnavalitsus linnavolikogu ülesandeis",
+    "kuup_esimene_koosolek": "1940-08-20",
+    "kuup_viimane_koosolek": "1941-01-17",
+    "valimisnimekiri_allikas": null,
+    "valimistulemuste_nimekiri_allikas": null,
+    "volinike_kandidaatide_nimekiri_allikas": null
+  }
+]

@@ -1,0 +1,3031 @@
+[
+  {
+    "id": 1,
+    "perenimi": "Aavik",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": "Johann",
+    "valitud": [
+      1927,
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 2,
+    "perenimi": "Ackermann",
+    "alt_perenimi": null,
+    "eesnimi": "Arthur",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 3,
+    "perenimi": "Adamson",
+    "alt_perenimi": null,
+    "eesnimi": "Mart",
+    "alt_eesnimi": "Martin,Märt",
+    "valitud": [
+      1924,
+      1927,
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 4,
+    "perenimi": "Ainson",
+    "alt_perenimi": null,
+    "eesnimi": "Hans",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 5,
+    "perenimi": "Akermann",
+    "alt_perenimi": null,
+    "eesnimi": "Juhan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 6,
+    "perenimi": "Allik",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1921,
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 7,
+    "perenimi": "Alver",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 8,
+    "perenimi": "Anderson",
+    "alt_perenimi": null,
+    "eesnimi": "Hildegard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 9,
+    "perenimi": "Annok",
+    "alt_perenimi": null,
+    "eesnimi": "Voldemar-Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 10,
+    "perenimi": "Audova",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 11,
+    "perenimi": "Beifeldt",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 12,
+    "perenimi": "Belousov",
+    "alt_perenimi": null,
+    "eesnimi": "Nasari",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 13,
+    "perenimi": "Bernakoff",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 14,
+    "perenimi": "Bežanitskaja",
+    "alt_perenimi": "Bezhanitskaja",
+    "eesnimi": "Klavdia",
+    "alt_eesnimi": "Klaudia",
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 15,
+    "perenimi": "Braats",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 16,
+    "perenimi": "Bulgarin",
+    "alt_perenimi": null,
+    "eesnimi": "Vetscheslav",
+    "alt_eesnimi": "Wetsheslaw",
+    "valitud": [
+      1924,
+      1927
+    ]
+  },
+  {
+    "id": 17,
+    "perenimi": "Bundt",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 18,
+    "perenimi": "Daugull",
+    "alt_perenimi": null,
+    "eesnimi": "Ernst",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 19,
+    "perenimi": "Eidermann",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 20,
+    "perenimi": "Emblik",
+    "alt_perenimi": null,
+    "eesnimi": "Julie",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 21,
+    "perenimi": "Erdmann",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 22,
+    "perenimi": "Grau",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 23,
+    "perenimi": "Gross",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 24,
+    "perenimi": "Haller",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 25,
+    "perenimi": "Hanberg",
+    "alt_perenimi": null,
+    "eesnimi": "Leonhard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 26,
+    "perenimi": "Hanko",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 27,
+    "perenimi": "Hartmann",
+    "alt_perenimi": null,
+    "eesnimi": "Voldemar",
+    "alt_eesnimi": "Woldemar",
+    "valitud": [
+      1924,
+      1930
+    ]
+  },
+  {
+    "id": 28,
+    "perenimi": "Heidemann",
+    "alt_perenimi": null,
+    "eesnimi": "Hans",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 29,
+    "perenimi": "Hein",
+    "alt_perenimi": null,
+    "eesnimi": "Ulrich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 30,
+    "perenimi": "Hindrikson",
+    "alt_perenimi": null,
+    "eesnimi": "Gustav-Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 31,
+    "perenimi": "Hirsch",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 32,
+    "perenimi": "Hirschfeldt",
+    "alt_perenimi": null,
+    "eesnimi": "Alwil",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 33,
+    "perenimi": "Huik",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 34,
+    "perenimi": "Iise",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 35,
+    "perenimi": "Imelik",
+    "alt_perenimi": null,
+    "eesnimi": "Hendrik",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 36,
+    "perenimi": "Ingermann",
+    "alt_perenimi": null,
+    "eesnimi": "Paul",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 37,
+    "perenimi": "Jaaska",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 38,
+    "perenimi": "Jaska",
+    "alt_perenimi": null,
+    "eesnimi": "Arnold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 39,
+    "perenimi": "Jaska",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 40,
+    "perenimi": "Johanson",
+    "alt_perenimi": null,
+    "eesnimi": "Leopold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 41,
+    "perenimi": "Jonas",
+    "alt_perenimi": null,
+    "eesnimi": "Erich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 42,
+    "perenimi": "Kaas",
+    "alt_perenimi": null,
+    "eesnimi": "Hugo",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 43,
+    "perenimi": "Kala",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 44,
+    "perenimi": "Kampmann",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 45,
+    "perenimi": "Kangro",
+    "alt_perenimi": null,
+    "eesnimi": "Fromhold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 46,
+    "perenimi": "Karheiding",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 47,
+    "perenimi": "Karin",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1927
+    ]
+  },
+  {
+    "id": 48,
+    "perenimi": "Karlson",
+    "alt_perenimi": null,
+    "eesnimi": "Karl-Ferdinand",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 49,
+    "perenimi": "Kase",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 50,
+    "perenimi": "Keiss",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924,
+      1927
+    ]
+  },
+  {
+    "id": 51,
+    "perenimi": "Kena",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 52,
+    "perenimi": "Kippik",
+    "alt_perenimi": null,
+    "eesnimi": "Johann",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 53,
+    "perenimi": "Kirs",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 54,
+    "perenimi": "Klau",
+    "alt_perenimi": null,
+    "eesnimi": "Sigismund",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 55,
+    "perenimi": "Koch",
+    "alt_perenimi": null,
+    "eesnimi": "Konrad",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 56,
+    "perenimi": "Kokla",
+    "alt_perenimi": null,
+    "eesnimi": "Konstantin",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 57,
+    "perenimi": "Kopli",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 58,
+    "perenimi": "Koppel",
+    "alt_perenimi": null,
+    "eesnimi": "Voldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 59,
+    "perenimi": "Kornev",
+    "alt_perenimi": null,
+    "eesnimi": "Nikolai",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 60,
+    "perenimi": "Kriisa",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1924,
+      1927,
+      1930,
+      1939
+    ]
+  },
+  {
+    "id": 61,
+    "perenimi": "Kruse",
+    "alt_perenimi": null,
+    "eesnimi": "Nikolai",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 62,
+    "perenimi": "Kubbo",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard-Alfred",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 63,
+    "perenimi": "Kullam",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 64,
+    "perenimi": "Kurg",
+    "alt_perenimi": null,
+    "eesnimi": "Kristjan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 65,
+    "perenimi": "Kurg",
+    "alt_perenimi": null,
+    "eesnimi": "Margus",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 66,
+    "perenimi": "Kurs-Olesk",
+    "alt_perenimi": null,
+    "eesnimi": "Minni",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1924,
+      1927
+    ]
+  },
+  {
+    "id": 67,
+    "perenimi": "Kuusloo",
+    "alt_perenimi": "Kustlov",
+    "eesnimi": "Villem",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 68,
+    "perenimi": "Kutta",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 69,
+    "perenimi": "Kuum",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 70,
+    "perenimi": "Kõpp",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 71,
+    "perenimi": "Kähr",
+    "alt_perenimi": null,
+    "eesnimi": "Voldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 72,
+    "perenimi": "Käppa",
+    "alt_perenimi": "Käpps",
+    "eesnimi": "Gustav",
+    "alt_eesnimi": "Gustaw",
+    "valitud": [
+      1917,
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 73,
+    "perenimi": "Küla",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1921
+    ]
+  },
+  {
+    "id": 74,
+    "perenimi": "Laja",
+    "alt_perenimi": null,
+    "eesnimi": "Ferdinand",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 75,
+    "perenimi": "Lang",
+    "alt_perenimi": null,
+    "eesnimi": "Juhan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 76,
+    "perenimi": "Laur",
+    "alt_perenimi": null,
+    "eesnimi": "Arnold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 77,
+    "perenimi": "Laurits",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 78,
+    "perenimi": "Lell",
+    "alt_perenimi": null,
+    "eesnimi": "Hans",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 79,
+    "perenimi": "Lepik",
+    "alt_perenimi": "Leppik",
+    "eesnimi": "Karl",
+    "alt_eesnimi": "Kaarel",
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 80,
+    "perenimi": "Lepp",
+    "alt_perenimi": null,
+    "eesnimi": "Hermann",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 81,
+    "perenimi": "Lepp",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 82,
+    "perenimi": "Lill",
+    "alt_perenimi": null,
+    "eesnimi": "Julius",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 83,
+    "perenimi": "Linkberg",
+    "alt_perenimi": null,
+    "eesnimi": "Artur",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 84,
+    "perenimi": "Linnomägi",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 85,
+    "perenimi": "Luck",
+    "alt_perenimi": null,
+    "eesnimi": "Otto",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 86,
+    "perenimi": "Luik",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1924,
+      1927,
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 87,
+    "perenimi": "Luisa",
+    "alt_perenimi": null,
+    "eesnimi": "Ludwig",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 88,
+    "perenimi": "Lukk",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 89,
+    "perenimi": "Luksepp",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 90,
+    "perenimi": "Lätti",
+    "alt_perenimi": null,
+    "eesnimi": "Alfred",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 91,
+    "perenimi": "Maim",
+    "alt_perenimi": null,
+    "eesnimi": "Richard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 92,
+    "perenimi": "Marmor",
+    "alt_perenimi": null,
+    "eesnimi": "Albert",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 93,
+    "perenimi": "Massakas",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 94,
+    "perenimi": "Mauer",
+    "alt_perenimi": null,
+    "eesnimi": "Martin",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 95,
+    "perenimi": "Meister",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 96,
+    "perenimi": "Mekkart",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 97,
+    "perenimi": "Meksi",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 98,
+    "perenimi": "Meoma",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 99,
+    "perenimi": "Meyer",
+    "alt_perenimi": "Meier",
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1927
+    ]
+  },
+  {
+    "id": 100,
+    "perenimi": "Michelson",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 101,
+    "perenimi": "Miger",
+    "alt_perenimi": null,
+    "eesnimi": "Otto",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 102,
+    "perenimi": "Mihkelson",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 103,
+    "perenimi": "Morin",
+    "alt_perenimi": null,
+    "eesnimi": "Arnold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 104,
+    "perenimi": "Mork",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 105,
+    "perenimi": "Mõru",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1924,
+      1927,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 106,
+    "perenimi": "Mäelo",
+    "alt_perenimi": null,
+    "eesnimi": "Helmi",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 107,
+    "perenimi": "Mägi",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": "Jaan",
+    "valitud": [
+      1917,
+      1921
+    ]
+  },
+  {
+    "id": 108,
+    "perenimi": "Mühlberg",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 109,
+    "perenimi": "Müürsepp",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 110,
+    "perenimi": "Naaris",
+    "alt_perenimi": null,
+    "eesnimi": "Hugo",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 111,
+    "perenimi": "Nahk",
+    "alt_perenimi": null,
+    "eesnimi": "Julius",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 112,
+    "perenimi": "Nieländer",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 113,
+    "perenimi": "Nõmmits",
+    "alt_perenimi": null,
+    "eesnimi": "Tõnis",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 114,
+    "perenimi": "Ojar",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 115,
+    "perenimi": "Oksa",
+    "alt_perenimi": null,
+    "eesnimi": "Arnold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 116,
+    "perenimi": "Olesk",
+    "alt_perenimi": null,
+    "eesnimi": "Lui",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1921,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 117,
+    "perenimi": "Orav",
+    "alt_perenimi": null,
+    "eesnimi": "Hans",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 118,
+    "perenimi": "Paabo",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 119,
+    "perenimi": "Pahk",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924,
+      1927,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 120,
+    "perenimi": "Paigaline",
+    "alt_perenimi": null,
+    "eesnimi": "Emil",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 121,
+    "perenimi": "Panksep",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 122,
+    "perenimi": "Pau",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 123,
+    "perenimi": "Peets",
+    "alt_perenimi": null,
+    "eesnimi": "Gustav",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 124,
+    "perenimi": "Pehap",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 125,
+    "perenimi": "Peitel",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 126,
+    "perenimi": "Peterson",
+    "alt_perenimi": null,
+    "eesnimi": "Hermann",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 127,
+    "perenimi": "Pfaff",
+    "alt_perenimi": null,
+    "eesnimi": "Konrad",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 128,
+    "perenimi": "Piip",
+    "alt_perenimi": null,
+    "eesnimi": "Ants",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 129,
+    "perenimi": "Piir",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 130,
+    "perenimi": "Pikkand",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 131,
+    "perenimi": "Post",
+    "alt_perenimi": null,
+    "eesnimi": "Georg",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 132,
+    "perenimi": "Posti",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 133,
+    "perenimi": "Punga",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": "Alexander",
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 134,
+    "perenimi": "Põld",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1921,
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 135,
+    "perenimi": "Põltsama",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 136,
+    "perenimi": "Pächter",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 137,
+    "perenimi": "Pälson",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 138,
+    "perenimi": "Pärn",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924,
+      1927
+    ]
+  },
+  {
+    "id": 139,
+    "perenimi": "Ratnik",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 140,
+    "perenimi": "Raudsepp",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 141,
+    "perenimi": "Raudsepp",
+    "alt_perenimi": "Raudsep",
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919,
+      1921,
+      1924,
+      1927,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 142,
+    "perenimi": "Reeben",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921,
+      1927
+    ]
+  },
+  {
+    "id": 143,
+    "perenimi": "Reimann",
+    "alt_perenimi": null,
+    "eesnimi": "Marie",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 144,
+    "perenimi": "Rekand",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": "Jaan-Aleksander",
+    "valitud": [
+      1924,
+      1927
+    ]
+  },
+  {
+    "id": 145,
+    "perenimi": "Ronimois",
+    "alt_perenimi": null,
+    "eesnimi": "Hans",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 146,
+    "perenimi": "Rutopõld",
+    "alt_perenimi": null,
+    "eesnimi": "Gustaw",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 147,
+    "perenimi": "Ruuben",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 148,
+    "perenimi": "Rütli",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": "Johan Oskar, Johan-Oskar",
+    "valitud": [
+      1921,
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 149,
+    "perenimi": "Saarema",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 150,
+    "perenimi": "Sapotzki",
+    "alt_perenimi": null,
+    "eesnimi": "Ludvig",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 151,
+    "perenimi": "Saral",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1939
+    ]
+  },
+  {
+    "id": 152,
+    "perenimi": "Sassi",
+    "alt_perenimi": null,
+    "eesnimi": "Woldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 153,
+    "perenimi": "Schmidt",
+    "alt_perenimi": null,
+    "eesnimi": "Nikolai",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 154,
+    "perenimi": "Seeberg",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924
+    ]
+  },
+  {
+    "id": 155,
+    "perenimi": "Seidelbach",
+    "alt_perenimi": "Siedelbach",
+    "eesnimi": "Leopold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 156,
+    "perenimi": "Sepp",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 157,
+    "perenimi": "Siil",
+    "alt_perenimi": null,
+    "eesnimi": "Voldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 158,
+    "perenimi": "Sild",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 159,
+    "perenimi": "Simm",
+    "alt_perenimi": null,
+    "eesnimi": "Ants",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 160,
+    "perenimi": "Siska",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 161,
+    "perenimi": "Stackelberg",
+    "alt_perenimi": null,
+    "eesnimi": "Valter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1934
+    ]
+  },
+  {
+    "id": 162,
+    "perenimi": "Stallmeister",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921
+    ]
+  },
+  {
+    "id": 163,
+    "perenimi": "Stein",
+    "alt_perenimi": null,
+    "eesnimi": "Arnold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 164,
+    "perenimi": "Steinberg",
+    "alt_perenimi": null,
+    "eesnimi": "Ewald",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 165,
+    "perenimi": "Sumberg",
+    "alt_perenimi": null,
+    "eesnimi": "Herman",
+    "alt_eesnimi": "Hermann",
+    "valitud": [
+      1921,
+      1924,
+      1927,
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 166,
+    "perenimi": "Sütt",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": "Johann,Juhan",
+    "valitud": [
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 167,
+    "perenimi": "Zirkel",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 168,
+    "perenimi": "Zur-Mühlen",
+    "alt_perenimi": null,
+    "eesnimi": "Erich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 169,
+    "perenimi": "Tallo",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 170,
+    "perenimi": "Tamm",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 171,
+    "perenimi": "Tamman",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 172,
+    "perenimi": "Tamman",
+    "alt_perenimi": "Tammann",
+    "eesnimi": "Voldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 173,
+    "perenimi": "Tiimann",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 174,
+    "perenimi": "Timmermann",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 175,
+    "perenimi": "Toomingas",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919,
+      1921
+    ]
+  },
+  {
+    "id": 176,
+    "perenimi": "Treial",
+    "alt_perenimi": null,
+    "eesnimi": "Hugo-August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 177,
+    "perenimi": "Treiberg",
+    "alt_perenimi": "Tarvel",
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1921,
+      1924,
+      1927,
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 178,
+    "perenimi": "Treumann",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924,
+      1927,
+      1930,
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 179,
+    "perenimi": "Tsõgankow",
+    "alt_perenimi": null,
+    "eesnimi": "Jakob",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 180,
+    "perenimi": "Tubin",
+    "alt_perenimi": null,
+    "eesnimi": "Villem",
+    "alt_eesnimi": "Willem",
+    "valitud": [
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 181,
+    "perenimi": "Unt",
+    "alt_perenimi": null,
+    "eesnimi": "Bernhard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927
+    ]
+  },
+  {
+    "id": 182,
+    "perenimi": "Unt",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 183,
+    "perenimi": "Unt",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 184,
+    "perenimi": "Vain",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 185,
+    "perenimi": "Valter",
+    "alt_perenimi": null,
+    "eesnimi": "Herman",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934
+    ]
+  },
+  {
+    "id": 186,
+    "perenimi": "Vellema",
+    "alt_perenimi": "Vellberg",
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930,
+      1934
+    ]
+  },
+  {
+    "id": 187,
+    "perenimi": "Vihalem",
+    "alt_perenimi": null,
+    "eesnimi": "Hugo",
+    "alt_eesnimi": null,
+    "valitud": [
+      1934,
+      1939
+    ]
+  },
+  {
+    "id": 188,
+    "perenimi": "Viik",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1930
+    ]
+  },
+  {
+    "id": 189,
+    "perenimi": "Villberg",
+    "alt_perenimi": "Wilberg",
+    "eesnimi": "Martin",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1924,
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 190,
+    "perenimi": "Weimer",
+    "alt_perenimi": null,
+    "eesnimi": "Arnold",
+    "alt_eesnimi": null,
+    "valitud": [
+      1924
+    ]
+  },
+  {
+    "id": 192,
+    "perenimi": "Õunapuu",
+    "alt_perenimi": null,
+    "eesnimi": "Mihkel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1927,
+      1930
+    ]
+  },
+  {
+    "id": 193,
+    "perenimi": "Hion",
+    "alt_perenimi": null,
+    "eesnimi": "Viktor",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 194,
+    "perenimi": "Ilus",
+    "alt_perenimi": null,
+    "eesnimi": "Olinde",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 195,
+    "perenimi": "Jalak",
+    "alt_perenimi": null,
+    "eesnimi": "Kristjan-Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 196,
+    "perenimi": "Karu",
+    "alt_perenimi": null,
+    "eesnimi": "Marta",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 197,
+    "perenimi": "Kirch",
+    "alt_perenimi": null,
+    "eesnimi": "Bernhard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 199,
+    "perenimi": "Koplus",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 200,
+    "perenimi": "Kull",
+    "alt_perenimi": null,
+    "eesnimi": "Ernst-Voldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 201,
+    "perenimi": "Maasik",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 202,
+    "perenimi": "Mark",
+    "alt_perenimi": null,
+    "eesnimi": "Heinrich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 203,
+    "perenimi": "Reedre",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander-Daniel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 204,
+    "perenimi": "Reisner",
+    "alt_perenimi": null,
+    "eesnimi": "August-Artur",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 205,
+    "perenimi": "Solba",
+    "alt_perenimi": null,
+    "eesnimi": "Emilie",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 206,
+    "perenimi": "Sõshtshikow",
+    "alt_perenimi": null,
+    "eesnimi": "Mihhail",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 207,
+    "perenimi": "Tein",
+    "alt_perenimi": null,
+    "eesnimi": "Friedrich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 208,
+    "perenimi": "Temmo",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 209,
+    "perenimi": "Tõnisson",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 210,
+    "perenimi": "Truupõld",
+    "alt_perenimi": null,
+    "eesnimi": "Richard Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1939
+    ]
+  },
+  {
+    "id": 211,
+    "perenimi": "Ammon",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 212,
+    "perenimi": "Arens",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 213,
+    "perenimi": "Asson",
+    "alt_perenimi": null,
+    "eesnimi": "Emma",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 214,
+    "perenimi": "Bach",
+    "alt_perenimi": null,
+    "eesnimi": "Artur",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 215,
+    "perenimi": "Brik",
+    "alt_perenimi": null,
+    "eesnimi": "Woldemar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 216,
+    "perenimi": "Bätge",
+    "alt_perenimi": "Baetge",
+    "eesnimi": "Roman",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919
+    ]
+  },
+  {
+    "id": 217,
+    "perenimi": "Ernits",
+    "alt_perenimi": null,
+    "eesnimi": "Willem",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 218,
+    "perenimi": "Freymann",
+    "alt_perenimi": null,
+    "eesnimi": "Walter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 219,
+    "perenimi": "Gens",
+    "alt_perenimi": null,
+    "eesnimi": "Julius",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 220,
+    "perenimi": "Greinert",
+    "alt_perenimi": null,
+    "eesnimi": "Lebrecht",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 221,
+    "perenimi": "Holst",
+    "alt_perenimi": null,
+    "eesnimi": "Klaara",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 222,
+    "perenimi": "Jans",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 223,
+    "perenimi": "Juhanson",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 224,
+    "perenimi": "Kapsta",
+    "alt_perenimi": null,
+    "eesnimi": "Ernst",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 225,
+    "perenimi": "Keerdo",
+    "alt_perenimi": null,
+    "eesnimi": "Paul",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 226,
+    "perenimi": "Korb",
+    "alt_perenimi": null,
+    "eesnimi": "Robert",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 227,
+    "perenimi": "Laagus",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 228,
+    "perenimi": "Lattik",
+    "alt_perenimi": null,
+    "eesnimi": "Samuel",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 229,
+    "perenimi": "Lehman",
+    "alt_perenimi": null,
+    "eesnimi": "Johan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919
+    ]
+  },
+  {
+    "id": 230,
+    "perenimi": "Liigand",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 231,
+    "perenimi": "Lind",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 232,
+    "perenimi": "Lomp",
+    "alt_perenimi": null,
+    "eesnimi": "Julius",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 233,
+    "perenimi": "Metslang",
+    "alt_perenimi": null,
+    "eesnimi": "Gustaw",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 234,
+    "perenimi": "Märtson",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 235,
+    "perenimi": "Ostrat",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919
+    ]
+  },
+  {
+    "id": 236,
+    "perenimi": "Parts",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919
+    ]
+  },
+  {
+    "id": 237,
+    "perenimi": "Roht",
+    "alt_perenimi": null,
+    "eesnimi": "Gustaw",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 238,
+    "perenimi": "Schiffer",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 239,
+    "perenimi": "Sternfeldt",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 240,
+    "perenimi": "Susi",
+    "alt_perenimi": null,
+    "eesnimi": "Julius",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 241,
+    "perenimi": "Sõber",
+    "alt_perenimi": null,
+    "eesnimi": "Hans",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 242,
+    "perenimi": "Sööt",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 243,
+    "perenimi": "Zimmermann",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1919
+    ]
+  },
+  {
+    "id": 244,
+    "perenimi": "Tõnisson",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919
+    ]
+  },
+  {
+    "id": 245,
+    "perenimi": "Wirkhaus",
+    "alt_perenimi": null,
+    "eesnimi": "Oskar",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917,
+      1919
+    ]
+  },
+  {
+    "id": 246,
+    "perenimi": "Anvelt",
+    "alt_perenimi": null,
+    "eesnimi": "Alma",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 247,
+    "perenimi": "Aule",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 248,
+    "perenimi": "Balod",
+    "alt_perenimi": null,
+    "eesnimi": "Eugenie",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 249,
+    "perenimi": "Barõshev",
+    "alt_perenimi": null,
+    "eesnimi": "Dmitri",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 250,
+    "perenimi": "Blaufeldt",
+    "alt_perenimi": null,
+    "eesnimi": "Alexander",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 251,
+    "perenimi": "Brock",
+    "alt_perenimi": null,
+    "eesnimi": "Egmont",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 252,
+    "perenimi": "Challandes",
+    "alt_perenimi": null,
+    "eesnimi": "Lev",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 253,
+    "perenimi": "Desnitski",
+    "alt_perenimi": null,
+    "eesnimi": "Vassili",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 254,
+    "perenimi": "Dimara",
+    "alt_perenimi": null,
+    "eesnimi": "Elfride",
+    "alt_eesnimi": "Elfrida",
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 255,
+    "perenimi": "Doskinski",
+    "alt_perenimi": null,
+    "eesnimi": "Vassili",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 256,
+    "perenimi": "Dvolaitskaja",
+    "alt_perenimi": null,
+    "eesnimi": "Klara",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 257,
+    "perenimi": "Engelhardt",
+    "alt_perenimi": null,
+    "eesnimi": "Paul Wilhelm",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 258,
+    "perenimi": "Fischer",
+    "alt_perenimi": null,
+    "eesnimi": "Johannes",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 259,
+    "perenimi": "Ivanov",
+    "alt_perenimi": null,
+    "eesnimi": "Vladimir",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 260,
+    "perenimi": "Kangro",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 261,
+    "perenimi": "Kasarinov",
+    "alt_perenimi": null,
+    "eesnimi": "Pjotr",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 262,
+    "perenimi": "Kessler",
+    "alt_perenimi": null,
+    "eesnimi": "Adolf",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 263,
+    "perenimi": "Kirs",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 264,
+    "perenimi": "Kivastik",
+    "alt_perenimi": null,
+    "eesnimi": "Eduard",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 265,
+    "perenimi": "Klement",
+    "alt_perenimi": null,
+    "eesnimi": "Jaan",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 266,
+    "perenimi": "Koppel",
+    "alt_perenimi": null,
+    "eesnimi": "Heinrich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 267,
+    "perenimi": "Kropman",
+    "alt_perenimi": null,
+    "eesnimi": "Itshõk",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 268,
+    "perenimi": "Kudrjavski",
+    "alt_perenimi": null,
+    "eesnimi": "Dmitri",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 269,
+    "perenimi": "Luik",
+    "alt_perenimi": null,
+    "eesnimi": "Vilhelm",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 270,
+    "perenimi": "Lukin",
+    "alt_perenimi": null,
+    "eesnimi": "August",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 271,
+    "perenimi": "Lukin",
+    "alt_perenimi": null,
+    "eesnimi": "Peeter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 272,
+    "perenimi": "Lüdke",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 273,
+    "perenimi": "Mikkelsaar",
+    "alt_perenimi": null,
+    "eesnimi": "Friedrich Volrad",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 274,
+    "perenimi": "Mutso",
+    "alt_perenimi": null,
+    "eesnimi": "Martin",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 275,
+    "perenimi": "Nieländer",
+    "alt_perenimi": null,
+    "eesnimi": "Rudolph",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 276,
+    "perenimi": "Ottho",
+    "alt_perenimi": null,
+    "eesnimi": "Friedrich Kasimir",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 277,
+    "perenimi": "Parik",
+    "alt_perenimi": null,
+    "eesnimi": "Jüri",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 278,
+    "perenimi": "Podrädshik",
+    "alt_perenimi": null,
+    "eesnimi": "Aleksandr",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 279,
+    "perenimi": "Raal",
+    "alt_perenimi": null,
+    "eesnimi": "Julie",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 280,
+    "perenimi": "Raudsepp",
+    "alt_perenimi": null,
+    "eesnimi": "Joosep",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 281,
+    "perenimi": "Rebane-Sild",
+    "alt_perenimi": null,
+    "eesnimi": "Johanna",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 282,
+    "perenimi": "Rosenthal",
+    "alt_perenimi": null,
+    "eesnimi": "Karl",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 283,
+    "perenimi": "Russis",
+    "alt_perenimi": null,
+    "eesnimi": "Heinrich",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 284,
+    "perenimi": "Rättsepp",
+    "alt_perenimi": null,
+    "eesnimi": "Valter",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 285,
+    "perenimi": "Saint-Hilaire",
+    "alt_perenimi": null,
+    "eesnimi": "Konstantin",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 286,
+    "perenimi": "Shtshukin",
+    "alt_perenimi": null,
+    "eesnimi": "Nikolai",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 287,
+    "perenimi": "Zion",
+    "alt_perenimi": null,
+    "eesnimi": "David",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  },
+  {
+    "id": 288,
+    "perenimi": "Tonska",
+    "alt_perenimi": null,
+    "eesnimi": "Martin",
+    "alt_eesnimi": null,
+    "valitud": [
+      1917
+    ]
+  }
+]
